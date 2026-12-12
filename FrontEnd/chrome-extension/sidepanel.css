@@ -1,0 +1,87 @@
+body {
+    margin: 0;
+    padding: 15px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    max-width: 720px;
+    margin: 0 auto;
+}
+
+.header {
+    padding-bottom: 10px;
+    border-bottom: 1px solid #eee;
+}
+
+.header h2 {
+    margin: 0px;
+    color: #1a73e8;
+}
+
+.actions {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+button {
+    padding: 8px 16px;
+    background-color: #1a73e8;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+button:hover:not(:disabled) {
+    background-color: #1557b0;
+}
+
+button:disabled {
+    opacity: 0.65;
+    cursor: wait;
+}
+
+.input-section textarea,
+.notes textarea {
+    box-sizing: border-box;
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    resize: vertical;
+}
+
+.input-section textarea {
+    height: 120px;
+}
+
+.notes textarea {
+    height: 200px;
+    margin-bottom: 10px;
+}
+
+#results {
+    padding: 10px;
+    background-color: #f8f9fa;
+    border-radius: 4px;
+    margin-top: 20px;
+}
+
+.result-item {
+    background: white;
+    padding: 15px;
+    border-radius: 4px;
+    margin-bottom: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+.result-content {
+    margin-bottom: 10px;
+    line-height: 1.5;
+    white-space: pre-wrap;
+}
